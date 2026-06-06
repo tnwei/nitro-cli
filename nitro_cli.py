@@ -484,6 +484,11 @@ def write_play_files(org: str, comp: str, port: int, gpu: bool) -> str:
       SESSION_WHITELIST_BYPASS_KEY_FILE: "/run/secrets/session_whitelist_bypass_key"
       PROXY_DISABLE_CACHE: "1"
       PROXY_PREJUDGING_TIMEOUT_S: "120"
+    cap_add:
+      - SYS_ADMIN
+    security_opt:
+      - seccomp:unconfined
+      - apparmor:unconfined
     secrets:
       - session_whitelist_bypass_key
     networks:
