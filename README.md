@@ -1,5 +1,9 @@
 # Nitro CLI
 
+`pipx install git+https://github.com/tnwei/nitro-cli.git`
+
+---
+
 CLI client for `judge.nitro-ai.org`.
 
 ## Features
